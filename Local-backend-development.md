@@ -54,7 +54,7 @@ ru.tinkoff.tcb {
 }
 ```
 
-8. Create `secrets.conf` in ``/mockingbird-native/target/graalvm-native-image` with the following contents:
+8. Create `secrets.conf` in `/mockingbird-native/target/graalvm-native-image` with the following contents:
 
 ```
 secrets {
