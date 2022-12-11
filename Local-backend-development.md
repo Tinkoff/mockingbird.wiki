@@ -10,7 +10,7 @@ Follow the following steps:
 1. Install JDK 17. JDK vendor doesn't matter, you can use your preferred distribution. Note that if you choose to run on GraalVM or Liberica NIK, you'll need to install `js` module via `gu` to get scripting feature work properly.
 2. Download frontend artifacts from one of the latest [workflow runs](https://github.com/Tinkoff/mockingbird/actions)
 3. Create `/dist/out` directory in `frontend` directory and unpack artifact archive into it
-4. Create `local.conf` file in `/mockingbird/src/main/resources`. Here is a minimal example of configuration file:
+4. Create `local.conf` file in `/mockingbird/src/main/resources` (this path is already git-ignored). Here is a minimal example of configuration file:
 
 ```
 include classpath("application.conf")
