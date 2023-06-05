@@ -38,7 +38,7 @@ Follow the following steps:
 3. Download frontend artifacts from one of the latest [workflow runs](https://github.com/Tinkoff/mockingbird/actions)
 4. Create `/dist/out` directory in `/frontend` directory and unpack artifact archive into it
 5. Go to `/backend` directory
-6. Run `sbt project mockingbird-native; GraalVMNativeImage / packageBin`
+6. Run `sbt "project mockingbird-native; GraalVMNativeImage / packageBin"`
 7. Create `qa.conf` in `/mockingbird-native/target/graalvm-native-image` with the following contents:
 
 ```
